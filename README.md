@@ -1,5 +1,7 @@
 # electron-builder macOS `zip` framework-symlink regression (26.15.0)
 
+> Upstream issue: https://github.com/electron-userland/electron-builder/issues/9846
+
 Minimal reproduction for an electron-builder regression introduced in **26.15.0**:
 the macOS **`zip`** target no longer preserves the symlink farm inside `.framework`
 bundles. After the zip is extracted (e.g. by **Squirrel.Mac during auto-update**, or
